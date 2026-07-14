@@ -1,3 +1,14 @@
+.tbc-logo {
+    width: 100px;    
+    height: auto;
+    border-radius: 12px; 
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.tbc-logo:hover {
+    transform: scale(1.05);
+}
 body,
 h1,
 h2,
@@ -321,7 +332,7 @@ background:#f5f5f5;
 .mental-header{
 height:60vh;
 background:
-linear-gradient:(rgba(130, 231, 126, 0.5),rgba(0,0,0,.6)),
+linear-gradient(rgba(130, 231, 126, 0.5),rgba(0,0,0,.6)),
 url('../images/mental-banner.jpg');
 background-size:cover;
 background-position:center;
